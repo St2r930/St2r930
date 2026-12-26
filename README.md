@@ -1,20 +1,11 @@
-## Hi there 👋
-# Hi, I'm Petr
+# Hi, I'm Petr Baldakov
 
-BSc Data Science & AI student at The Hong Kong Polytechnic University.
+I'm a Year 1 student in BSc (Hons) Data Science and Artificial Intelligence at The Hong Kong Polytechnic University. I'm interested in AI agents, data, robotics and drones.
 
+**Working on now: [SkySearch](https://github.com/St2r930/skysearch)**, a search drone project in Python. It plans a survey route, flies it autonomously in the ArduPilot simulator and shows the flight on a live map. It also handles failures such as a lost link, low battery or GPS loss, and has 340+ tests. So far it flies only in the simulator. Separately, I built an FPV drone and flew it myself.
 
-<!--
-**St2r930/St2r930** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Learning next:** person detection with a camera, so that SkySearch can find people.
 
-Here are some ideas to get you started:
+**Open to summer 2027 internships** in software, data or AI. Email me: [baldakovpe@gmail.com](mailto:baldakovpe@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** Python, pytest, Git/GitHub Actions, MAVLink / ArduPilot SITL
